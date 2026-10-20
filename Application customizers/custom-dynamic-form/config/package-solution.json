@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "custom-dynamic-form-client-side-solution",
+    "id": "5d011e33-0606-4f65-bade-1c1b317f64c9",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Custom Dynamic Form description"
+      },
+      "longDescription": {
+        "default": "Custom Dynamic Form description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "custom-dynamic-form Feature",
+        "description": "The feature that activates elements of the custom-dynamic-form solution.",
+        "id": "e5044446-6a78-43b8-a623-bad35ba705b2",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/custom-dynamic-form.sppkg"
+  }
+}
