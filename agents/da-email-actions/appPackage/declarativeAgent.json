@@ -1,0 +1,22 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.9/schema.json",
+    "version": "v1.9",
+    "name": "E-mail action helper${{APP_NAME_SUFFIX}}",
+    "description": "Declarative agent created with Microsoft 365 Agents Toolkit",
+    "instructions": "$[file('instruction.txt')]",
+    "capabilities": [
+        {
+            "name": "EmailActions"
+        }
+    ],
+    "conversation_starters": [
+        {
+            "title": "Flag e-mails",
+            "text": "Mark undread e-mails as flagged for follow-up"
+        },
+        {
+            "title": "Send e-mail",
+            "text": "Compose and send a new e-mail regarding <topic> to <recipient>"
+        }
+    ]
+}
