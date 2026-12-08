@@ -1,0 +1,23 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.9/schema.json",
+    "version": "v1.9",
+    "name": "E-mail helper${{APP_NAME_SUFFIX}}",
+    "description": "Declarative agent created to retrieve information from emails",
+    "instructions": "$[file('instruction.txt')]",
+    "capabilities": [
+        {
+            "name": "Email",
+            "folders": [
+                {
+                    "folder_id": "drafts"
+                }
+            ]
+        }
+    ],
+    "conversation_starters": [
+        {
+            "title": "Draft e-mails",
+            "text": "Tell me about my draft e-mails?"
+        }
+    ]
+}
