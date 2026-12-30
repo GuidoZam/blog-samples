@@ -1,0 +1,128 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.pnPTreeView {
+  padding: 24px;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+.header {
+  max-width: 780px;
+  margin-bottom: 20px;
+
+  h2 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0;
+    line-height: 1.5;
+  }
+}
+
+.eyebrow {
+  margin-bottom: 8px;
+  color: "[theme:themePrimary, default: #0078d4]";
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.example,
+.exampleWide {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid "[theme:neutralLight, default: #edebe9]";
+  border-radius: 6px;
+  background: "[theme:white, default: #ffffff]";
+
+  h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0 0 14px;
+    line-height: 1.45;
+  }
+}
+
+.exampleWide {
+  grid-column: 1 / -1;
+}
+
+.customItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  padding: 4px 0;
+
+  i {
+    flex: 0 0 auto;
+    margin-top: 2px;
+    color: "[theme:themePrimary, default: #0078d4]";
+  }
+
+  span {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  strong,
+  small {
+    overflow-wrap: anywhere;
+  }
+
+  small {
+    color: "[theme:neutralSecondary, default: #605e5c]";
+  }
+}
+
+.statusPanel {
+  margin-bottom: 16px;
+  padding: 16px;
+  border: 1px solid "[theme:neutralLight, default: #edebe9]";
+  border-radius: 6px;
+  background: "[theme:neutralLighterAlt, default: #faf9f8]";
+
+  h3 {
+    margin: 0 0 12px;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: minmax(120px, 180px) minmax(0, 1fr);
+    gap: 8px 12px;
+    margin: 0;
+  }
+
+  dt {
+    color: "[theme:neutralSecondary, default: #605e5c]";
+    font-weight: 600;
+  }
+
+  dd {
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+}
