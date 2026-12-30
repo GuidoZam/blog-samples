@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "pn-p-tree-view-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/pnPTreeViewWebPart/PnPTreeViewWebPart.js",
+          "manifest": "./src/webparts/pnPTreeViewWebPart/PnPTreeViewWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PnPTreeViewWebPartStrings": "lib/webparts/pnPTreeViewWebPart/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

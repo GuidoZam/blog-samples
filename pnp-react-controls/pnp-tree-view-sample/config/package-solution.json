@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "pnp-tree-view-sample-client-side-solution",
+    "id": "fd43b08c-f907-439f-b421-15ca5ea8c67b",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Demonstrates PnP TreeView control scenarios in SPFx."
+      },
+      "longDescription": {
+        "default": "Demonstrates PnP TreeView control scenarios in SPFx."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "pnp-tree-view-sample Feature",
+        "description": "The feature that activates elements of the pnp-tree-view-sample solution.",
+        "id": "dd97be24-f2f3-49fd-a4dd-cf2050d3b4a1",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/pnp-tree-view-sample.sppkg"
+  }
+}
